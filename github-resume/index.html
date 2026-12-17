@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>左明成 · Mingcheng Zuo | 中国矿业大学</title>
+  <meta name="description" content="左明成，中国矿业大学计算机科学与技术学院/人工智能学院副教授、博士生导师，江苏省青托、江苏省产业专家。研究方向：复杂工程设计问题的智能优化理论与方法、高耦合多变量的时间序列预测理论与方法。">
+  <meta name="keywords" content="左明成, Mingcheng Zuo, 中国矿业大学, 智能优化, 进化计算, 约束多目标优化, 时间序列预测, 矿山综合能源系统">
+  <meta name="author" content="左明成">
+  <link rel="canonical" href="https://mingchengzuo.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="左明成 · Mingcheng Zuo">
+  <meta property="og:description" content="中国矿业大学副教授、博士生导师 · 智能优化与时间序列预测">
+  <meta property="og:url" content="https://mingchengzuo.github.io/">
+  <meta property="og:image" content="https://mingchengzuo.github.io/assets/img/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        root.setAttribute("data-theme", theme);
+      } catch (e) {
+        root.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "左明成",
+    "alternateName": "Mingcheng Zuo",
+    "url": "https://mingchengzuo.github.io/",
+    "image": "https://mingchengzuo.github.io/assets/img/profile.jpg",
+    "email": "mailto:mingcheng.zuo@cumt.edu.cn",
+    "jobTitle": "副教授、博士生导师",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "中国矿业大学"
+    },
+    "sameAs": [
+      "https://github.com/MingchengZuo"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="左明成 · 返回顶部">
+        <span class="brand-mark" aria-hidden="true">左</span>
+        <span class="brand-text">左明成<small>Mingcheng Zuo</small></span>
+      </a>
+
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#research">研究方向</a>
+        <a href="#experience">经历</a>
+        <a href="#projects">项目</a>
+        <a href="#publications">论文</a>
+        <a href="#awards">获奖</a>
+        <a href="#patents">专利</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="切换到深色模式" title="切换到深色模式">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <button class="icon-btn" id="printBtn" type="button" aria-label="打印或保存为 PDF" title="打印 / 保存为 PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== Hero ==================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Academic CV · 2026</p>
+            <h1 id="hero-title">左明成<span class="h1-en">Mingcheng Zuo</span></h1>
+            <p class="hero-role">副教授 <span class="dot" aria-hidden="true">·</span> 博士生导师</p>
+            <p class="hero-affil">中国矿业大学 计算机科学与技术学院 / 人工智能学院</p>
+            <p class="hero-meta">
+              <span><em>出生</em>1992.09</span>
+              <span><em>籍贯</em>山东 · 烟台</span>
+            </p>
+
+            <div class="tag-row" aria-label="学术标签">
+              <span class="tag tag-gold">江苏省青托</span>
+              <span class="tag tag-gold">江苏省产业专家</span>
+              <span class="tag">智能优化</span>
+              <span class="tag">时间序列预测</span>
+              <span class="tag">矿山综合能源系统</span>
+            </div>
+
+            <p class="hero-lead">研究复杂工程设计问题的智能优化理论与方法，以及高耦合多变量时间序列预测理论与方法，应用于矿山综合能源系统、模拟集成电路优化设计、多模态协同演化预测与设备故障诊断等问题。</p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="mailto:mingcheng.zuo@cumt.edu.cn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="m3 7 9 6 9-6"/>
+                </svg>
+                发送邮件
+              </a>
+              <a class="btn btn-ghost" href="assets/pdf/zuo-mingcheng-resume.pdf" download="左明成-简历.pdf">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12"/>
+                  <path d="m7 10 5 5 5-5"/>
+                  <path d="M5 21h14"/>
+                </svg>
+                下载简历 PDF
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/MingchengZuo" target="_blank" rel="noopener me">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                </svg>
+                GitHub
+              </a>
+            </div>
+            <p class="print-contact">邮箱：mingcheng.zuo@cumt.edu.cn　|　电话：133-4998-7465　|　GitHub：github.com/MingchengZuo</p>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="portrait-card">
+              <div class="portrait-frame">
+                <img src="assets/img/profile.jpg" alt="左明成个人照片" width="189" height="233">
+                <span class="portrait-corner" aria-hidden="true"></span>
+              </div>
+              <figcaption class="portrait-caption">
+                <div>
+                  <strong>左明成</strong>
+                  <span>Mingcheng Zuo</span>
+                </div>
+                <span class="portrait-badge" aria-label="中国矿业大学">CUMT</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><b>2</b><span>主持国家自然科学基金项目</span></div>
+          <div class="stat"><b>13</b><span>代表性论文</span></div>
+          <div class="stat"><b>10</b><span>中科院一区论文</span></div>
+          <div class="stat"><b>7</b><span>科研 / 论文获奖</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Research ==================== -->
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <span class="section-num" aria-hidden="true">01</span>
+            <div>
+              <p class="section-kicker">Research Interests</p>
+              <h2 id="research-title">研究方向</h2>
+              <p class="section-sub">围绕复杂工程设计问题的智能优化与高耦合多变量时间序列预测，开展理论研究与工程应用。</p>
+            </div>
+          </div>
+          <a class="section-link" href="#publications">相关论文 <span aria-hidden="true">→</span></a>
+        </header>
+
+        <div class="research-grid">
+          <article class="research-card" data-reveal>
+            <div class="research-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="5" cy="6" r="2"/>
+                <circle cx="19" cy="6" r="2"/>
+                <circle cx="12" cy="18" r="2"/>
+                <path d="M7 6h10M6.1 7.8l5 8.4M17.9 7.8l-5 8.4"/>
+              </svg>
+            </div>
+            <h3>复杂工程设计问题的智能优化理论与方法</h3>
+            <p>研究复杂工程设计问题的智能优化理论与方法，应用于矿山综合能源系统和模拟集成电路优化设计等问题。</p>
+            <div class="keyword-list" aria-label="关键词">
+              <span class="keyword">进化优化</span>
+              <span class="keyword">约束多目标优化</span>
+              <span class="keyword">大规模优化</span>
+              <span class="keyword">矿山综合能源系统</span>
+              <span class="keyword">模拟集成电路优化设计</span>
+            </div>
+          </article>
+
+          <article class="research-card" data-reveal style="--delay: 90ms">
+            <div class="research-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m7 15 4-5 4 3 5-7"/>
+              </svg>
+            </div>
+            <h3>高耦合多变量的时间序列预测理论与方法</h3>
+            <p>研究高耦合多变量时间序列预测理论与方法，应用于数据多模态的协同演化预测和设备故障诊断等问题。</p>
+            <div class="keyword-list" aria-label="关键词">
+              <span class="keyword">时间序列预测</span>
+              <span class="keyword">多模态协同演化</span>
+              <span class="keyword">设备故障诊断</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Experience ==================== -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <span class="section-num" aria-hidden="true">02</span>
+            <div>
+              <p class="section-kicker">Appointments &amp; Education</p>
+              <h2 id="experience-title">工作与教育经历</h2>
+              <p class="section-sub">任职于中国矿业大学，博士毕业于中国地质大学（武汉），并于博洛尼亚大学开展国家公派联合培养。</p>
+            </div>
+          </div>
+          <span class="section-meta">2011 — 至今</span>
+        </header>
+
+        <div class="experience-grid">
+          <div class="timeline-group" data-reveal>
+            <h3 class="group-title">工作经历 <span class="group-count">2</span></h3>
+            <ol class="timeline">
+              <li class="timeline-item is-current">
+                <span class="timeline-date">2025.01 — 至今</span>
+                <h4>副教授、博士生导师</h4>
+                <p class="timeline-org">中国矿业大学 计算机科学与技术学院 / 人工智能学院</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">2021.01 — 2024.12</span>
+                <h4>讲师、硕士生导师</h4>
+                <p class="timeline-org">中国矿业大学 计算机科学与技术学院 / 人工智能学院</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="timeline-group" data-reveal style="--delay: 90ms">
+            <h3 class="group-title">教育经历 <span class="group-count">3</span></h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-date">2018.09 — 2020.01</span>
+                <h4>联合培养博士（CSC）</h4>
+                <p class="timeline-org">博洛尼亚大学 工学院</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">2015.09 — 2020.12</span>
+                <h4>博士</h4>
+                <p class="timeline-org">中国地质大学（武汉）计算机学院</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">2011.09 — 2015.06</span>
+                <h4>学士</h4>
+                <p class="timeline-org">中国地质大学（武汉）计算机学院</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Projects ==================== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <span class="section-num" aria-hidden="true">03</span>
+            <div>
+              <p class="section-kicker">Funded Projects</p>
+              <h2 id="projects-title">科研项目</h2>
+              <p class="section-sub">涵盖国家自然科学基金面上与青年项目、山东省自然科学基金及企业合作项目。</p>
+            </div>
+          </div>
+          <span class="section-meta"><b>9</b> 项</span>
+        </header>
+
+        <div class="project-grid">
+          <article class="project-card is-national" data-reveal>
+            <div class="project-top">
+              <span class="project-type">国家自然科学基金 · 面上项目</span>
+              <span class="status status-active">在研</span>
+            </div>
+            <h3>多模态协同演化驱动的矿山综合能源系统稳态运行优化理论与应用</h3>
+            <p class="project-meta"><span>批准号 62673482</span><span>2027.01 — 2030.12</span></p>
+            <div class="project-foot">
+              <span class="role">主持</span>
+              <span class="funding">50 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card is-national" data-reveal style="--delay: 70ms">
+            <div class="project-top">
+              <span class="project-type">国家自然科学基金 · 青年项目</span>
+              <span class="status status-active">在研</span>
+            </div>
+            <h3>多场景矿山综合能源系统运行的自我进化优化理论与应用</h3>
+            <p class="project-meta"><span>批准号 62303465</span><span>2024.01 — 2026.12</span></p>
+            <div class="project-foot">
+              <span class="role">主持</span>
+              <span class="funding">30 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-type">山东省自然科学基金 · 创新发展联合项目</span>
+              <span class="status status-done">结题</span>
+            </div>
+            <h3>分布式计算支撑的矿山综合能源系统自主运行优化</h3>
+            <p class="project-meta"><span>项目编号 ZR2022LZH017</span><span>2023.01 — 2025.12</span></p>
+            <div class="project-foot">
+              <span class="role">主持课题</span>
+              <span class="funding">100 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal style="--delay: 70ms">
+            <div class="project-top">
+              <span class="project-type">徐州市科技局 · 双高协同项目</span>
+              <span class="status status-active">在研</span>
+            </div>
+            <h3>制冷系统并发故障诊断与安全智能运维关键技术研发及产业化</h3>
+            <p class="project-meta"><span>2027.01 — 2029.12</span></p>
+            <div class="project-foot">
+              <span class="role">高校负责人</span>
+              <span class="funding">100 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-type">江苏省精创电气股份有限公司 · 企业合作</span>
+              <span class="status status-active">在研</span>
+            </div>
+            <h3>制冷系统节能管控与故障诊断关键技术研发</h3>
+            <p class="project-meta"><span>2025.01 — 2025.12</span></p>
+            <div class="project-foot">
+              <span class="role">主持</span>
+              <span class="funding">32 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal style="--delay: 70ms">
+            <div class="project-top">
+              <span class="project-type">淮北矿业传媒科技有限公司 · 企业合作</span>
+              <span class="status status-active">在研</span>
+            </div>
+            <h3>智慧班前会管理平台</h3>
+            <p class="project-meta"><span>2025.01 — 2025.05</span></p>
+            <div class="project-foot">
+              <span class="role">主持</span>
+              <span class="funding">15 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-type">西安煤科透明地质科技有限公司 · 企业合作</span>
+              <span class="status status-done">结题</span>
+            </div>
+            <h3>多源数据驱动下的工作面智能重构</h3>
+            <p class="project-meta"><span>2025.01 — 2025.05</span></p>
+            <div class="project-foot">
+              <span class="role">主持</span>
+              <span class="funding">10 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal style="--delay: 70ms">
+            <div class="project-top">
+              <span class="project-type">无锡牙博识医疗科技有限公司 · 企业合作</span>
+              <span class="status status-active">在研</span>
+            </div>
+            <h3>医院制冷节能系统研发</h3>
+            <p class="project-meta"><span>2026.11 — 2027.05</span></p>
+            <div class="project-foot">
+              <span class="role">主持</span>
+              <span class="funding">8 <small>万元</small></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-type">长风智控技术发展有限公司 · 企业合作</span>
+              <span class="status status-done">结题</span>
+            </div>
+            <h3>空调设备智慧用能规划系统研发</h3>
+            <p class="project-meta"><span>2023.06 — 2023.12</span></p>
+            <div class="project-foot">
+              <span class="role">主持</span>
+              <span class="funding">6 <small>万元</small></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Publications ==================== -->
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <span class="section-num" aria-hidden="true">04</span>
+            <div>
+              <p class="section-kicker">Selected Publications</p>
+              <h2 id="publications-title">发表论文</h2>
+              <p class="section-sub">代表性论文 13 篇，其中中科院一区论文 10 篇。</p>
+            </div>
+          </div>
+          <span class="section-meta"><b>13</b> 篇</span>
+        </header>
+
+        <div class="pub-toolbar" data-reveal>
+          <div class="pub-filters" role="group" aria-label="论文筛选">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部 <span>13</span></button>
+            <button class="filter-btn" type="button" data-filter="q1" aria-pressed="false">中科院一区 <span>10</span></button>
+            <button class="filter-btn" type="button" data-filter="cn" aria-pressed="false">中文期刊 <span>3</span></button>
+          </div>
+          <span class="pub-legend"><span class="star">*</span> 通讯作者</span>
+        </div>
+
+        <div class="pub-list" data-reveal>
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">01</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2024</span>
+              </div>
+              <h3 class="pub-title">Process knowledge-guided autonomous evolutionary optimization for constrained multi-objective problems</h3>
+              <p class="pub-authors"><strong>Zuo M</strong>, Gong D<span class="corr" title="通讯作者">*</span>, Wang Y, et al.</p>
+              <p class="pub-venue"><em>IEEE Transactions on Evolutionary Computation</em><span class="pub-pages">, 28(1), 193–207</span></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">02</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2026</span>
+              </div>
+              <h3 class="pub-title">Search Direction Learning Accelerates Evolutionary Optimization in Dispatching Large-Scale Coal Mine Integrated Energy Systems</h3>
+              <p class="pub-authors"><strong>Zuo M</strong>, Zhao G, Huang H<span class="corr" title="通讯作者">*</span>, Gong D<span class="corr" title="通讯作者">*</span>, et al.</p>
+              <p class="pub-venue"><em>IEEE Transactions on Evolutionary Computation</em></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">03</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2025</span>
+              </div>
+              <h3 class="pub-title">Constrained Multiobjective Evolutionary Optimization With Population Image Convolution</h3>
+              <p class="pub-authors"><strong>Zuo M</strong>, Gong D<span class="corr" title="通讯作者">*</span>, Wang R, et al.</p>
+              <p class="pub-venue"><em>IEEE Transactions on Systems, Man, and Cybernetics: Systems</em></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">04</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2026</span>
+              </div>
+              <h3 class="pub-title">Domain Knowledge-Embedded Multi-Objective Operation for Coal Mine Integrated Energy System with Deep Reinforcement Learning</h3>
+              <p class="pub-authors">Huang H, Liu Y, <strong>Zuo M</strong><span class="corr" title="通讯作者">*</span>, et al.</p>
+              <p class="pub-venue"><em>IEEE Transactions on Smart Grid</em></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">05</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2026</span>
+              </div>
+              <h3 class="pub-title">A Dual-Population Evolutionary Algorithm for Large-Scale Constrained Multi-Objective Optimization Leveraging Decision Variable Importance</h3>
+              <p class="pub-authors">Qian G, <strong>Zuo M</strong><span class="corr" title="通讯作者">*</span>, Zhang Y<span class="corr" title="通讯作者">*</span>, Gong D, et al.</p>
+              <p class="pub-venue"><em>IEEE Transactions on Systems, Man, and Cybernetics: Systems</em></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">06</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2026</span>
+              </div>
+              <h3 class="pub-title">Enhancing Search Efficiency in Large-Scale Constrained Multi-Objective Optimization Using a Decision Variable Importance Matrix</h3>
+              <p class="pub-authors">Qian G, <strong>Zuo M</strong><span class="corr" title="通讯作者">*</span>, Zhang Y<span class="corr" title="通讯作者">*</span>, Gong D, et al.</p>
+              <p class="pub-venue"><em>Swarm and Evolutionary Computation</em></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">07</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2025</span>
+              </div>
+              <h3 class="pub-title">Dual-image differential transformer for periodic lace surface defect detection</h3>
+              <p class="pub-authors">Jiao W, Cai X, Tian Y, <strong>Zuo M</strong><span class="corr" title="通讯作者">*</span>.</p>
+              <p class="pub-venue"><em>Engineering Applications of Artificial Intelligence</em><span class="pub-pages">, 148: 110386</span></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">08</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2022</span>
+              </div>
+              <h3 class="pub-title">A differential evolution algorithm with the guided movement for population and its application to interplanetary transfer trajectory design</h3>
+              <p class="pub-authors"><strong>Zuo M</strong><span class="corr" title="通讯作者">*</span>, Dai G, Peng L, et al.</p>
+              <p class="pub-venue"><em>Engineering Applications of Artificial Intelligence</em><span class="pub-pages">, 110: 104727</span></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">09</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2020</span>
+              </div>
+              <h3 class="pub-title">A case learning-based differential evolution algorithm for global optimization of interplanetary trajectory design</h3>
+              <p class="pub-authors"><strong>Zuo M</strong>, Dai G<span class="corr" title="通讯作者">*</span>, Peng L, et al.</p>
+              <p class="pub-venue"><em>Applied Soft Computing</em><span class="pub-pages">, 94: 106451</span></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="q1">
+            <span class="pub-num" aria-hidden="true">10</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-q1">中科院一区</span>
+                <span class="pub-year">2020</span>
+              </div>
+              <h3 class="pub-title">An envelope curve-based theory for the satellite coverage problems</h3>
+              <p class="pub-authors"><strong>Zuo M</strong>, Dai G<span class="corr" title="通讯作者">*</span>, Peng L, Wang M.</p>
+              <p class="pub-venue"><em>Aerospace Science and Technology</em><span class="pub-pages">, 105750</span></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="cn">
+            <span class="pub-num" aria-hidden="true">11</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-cn">中文期刊</span>
+                <span class="pub-year">2026</span>
+              </div>
+              <h3 class="pub-title">多环境选择策略引导的约束多目标进化优化算法</h3>
+              <p class="pub-authors"><strong>左明成</strong>，薛源，巩敦卫<span class="corr" title="通讯作者">*</span>，薛天洋</p>
+              <p class="pub-venue"><em>电子学报</em></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="cn">
+            <span class="pub-num" aria-hidden="true">12</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-cn">中文期刊</span>
+                <span class="pub-year">2024</span>
+              </div>
+              <h3 class="pub-title">深度嵌入适应度评估分配策略的约束多目标进化优化方法</h3>
+              <p class="pub-authors"><strong>左明成</strong>，巩敦卫<span class="corr" title="通讯作者">*</span></p>
+              <p class="pub-venue"><em>中国科学: 信息科学</em></p>
+            </div>
+          </article>
+
+          <article class="pub" data-cat="cn">
+            <span class="pub-num" aria-hidden="true">13</span>
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="badge badge-cn">中文期刊</span>
+                <span class="pub-year">2024</span>
+              </div>
+              <h3 class="pub-title">面向煤矿井下作业场景的安全帽佩戴识别算法研究</h3>
+              <p class="pub-authors"><strong>左明成</strong>，焦文华<span class="corr" title="通讯作者">*</span></p>
+              <p class="pub-venue"><em>中国安全科学学报</em></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Awards ==================== -->
+    <section class="section" id="awards" aria-labelledby="awards-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <span class="section-num" aria-hidden="true">05</span>
+            <div>
+              <p class="section-kicker">Honors &amp; Awards</p>
+              <h2 id="awards-title">科研 / 论文获奖</h2>
+              <p class="section-sub">获中国商业联合会一等奖、国际发明展览会银奖及多项学术会议最佳论文奖。</p>
+            </div>
+          </div>
+          <span class="section-meta"><b>7</b> 项</span>
+        </header>
+
+        <div class="award-grid">
+          <article class="award-card" data-reveal>
+            <div class="award-top">
+              <span class="award-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8M12 17v4"/>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                  <path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/>
+                </svg>
+              </span>
+              <div class="award-badges">
+                <span class="badge badge-gold">一等奖</span>
+                <span class="badge">序 2</span>
+              </div>
+            </div>
+            <h3>产品设计变更与生产调度同步智能优化关键技术及应用</h3>
+            <p class="award-org">中国商业联合会</p>
+          </article>
+
+          <article class="award-card" data-reveal style="--delay: 70ms">
+            <div class="award-top">
+              <span class="award-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8M12 17v4"/>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                  <path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/>
+                </svg>
+              </span>
+              <div class="award-badges">
+                <span class="badge badge-gold">银奖</span>
+                <span class="badge">序 3</span>
+              </div>
+            </div>
+            <h3>半钢子午胎智能成型硫化与分级检测装备研发及应用</h3>
+            <p class="award-org">第十二届国际发明展览会</p>
+          </article>
+
+          <article class="award-card" data-reveal>
+            <div class="award-top">
+              <span class="award-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8M12 17v4"/>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                  <path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/>
+                </svg>
+              </span>
+              <div class="award-badges">
+                <span class="badge badge-gold">最佳论文奖</span>
+                <span class="badge">2026</span>
+                <span class="badge">序 1</span>
+              </div>
+            </div>
+            <h3 lang="en">Multi-Objective Evolutionary Optimization Scheduling for Coal Mine Integrated Energy Systems Driven by Search-Direction Learning</h3>
+            <p class="award-org">International Conference on Intelligent System Control, Optimization and Applications</p>
+          </article>
+
+          <article class="award-card" data-reveal style="--delay: 70ms">
+            <div class="award-top">
+              <span class="award-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8M12 17v4"/>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                  <path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/>
+                </svg>
+              </span>
+              <div class="award-badges">
+                <span class="badge badge-gold">最佳论文奖</span>
+                <span class="badge">2025</span>
+                <span class="badge">序 2</span>
+              </div>
+            </div>
+            <h3 lang="en">Decision Tree-Assisted Decision Variable Analysis for Large-Scale Constrained Multi-Objective Evolutionary Optimization</h3>
+            <p class="award-org">第 20 届国际生物启发式计算理论与应用会议（BIC-TA 2025）</p>
+          </article>
+
+          <article class="award-card" data-reveal>
+            <div class="award-top">
+              <span class="award-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8M12 17v4"/>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                  <path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/>
+                </svg>
+              </span>
+              <div class="award-badges">
+                <span class="badge badge-gold">优秀海报奖</span>
+                <span class="badge">2025</span>
+                <span class="badge">序 1</span>
+              </div>
+            </div>
+            <h3>深度嵌入适应度评估分配策略的约束多目标进化优化</h3>
+            <p class="award-org">中国仿真学会 · 第八届智能仿真优化与调度会议</p>
+          </article>
+
+          <article class="award-card" data-reveal style="--delay: 70ms">
+            <div class="award-top">
+              <span class="award-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8M12 17v4"/>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                  <path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/>
+                </svg>
+              </span>
+              <div class="award-badges">
+                <span class="badge badge-gold">最佳论文奖</span>
+                <span class="badge">2024</span>
+                <span class="badge">序 1</span>
+              </div>
+            </div>
+            <h3>种群图像锐化的约束多目标进化优化方法</h3>
+            <p class="award-org">中国自动化大会</p>
+          </article>
+
+          <article class="award-card" data-reveal>
+            <div class="award-top">
+              <span class="award-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8M12 17v4"/>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                  <path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/>
+                </svg>
+              </span>
+              <div class="award-badges">
+                <span class="badge badge-gold">论文一等奖</span>
+                <span class="badge">2023</span>
+                <span class="badge">序 1</span>
+              </div>
+            </div>
+            <h3>过程知识引导的约束多目标进化优化</h3>
+            <p class="award-org">中国仿真学会 · 第六届智能仿真优化与调度会议</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Patents ==================== -->
+    <section class="section" id="patents" aria-labelledby="patents-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <span class="section-num" aria-hidden="true">06</span>
+            <div>
+              <p class="section-kicker">Invention Patents</p>
+              <h2 id="patents-title">发明专利</h2>
+              <p class="section-sub">围绕煤炭洗选、煤矿综合能源系统调度等方向开展技术研发。</p>
+            </div>
+          </div>
+          <span class="section-meta"><b>2</b> 项</span>
+        </header>
+
+        <div class="patent-grid">
+          <article class="patent-card" data-reveal>
+            <div class="patent-head">
+              <span class="patent-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
+                  <path d="M14 2v6h6"/>
+                  <path d="m9 15 2 2 4-4"/>
+                </svg>
+                发明专利
+              </span>
+              <span class="patent-year">2024</span>
+            </div>
+            <h3>深度强化学习和进化计算引导的煤炭洗选</h3>
+            <p class="patent-authors">左明成，王光辉，焦文华</p>
+            <p class="patent-no">ZL 2023 1 1640650.8</p>
+          </article>
+
+          <article class="patent-card" data-reveal style="--delay: 70ms">
+            <div class="patent-head">
+              <span class="patent-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
+                  <path d="M14 2v6h6"/>
+                  <path d="m9 15 2 2 4-4"/>
+                </svg>
+                发明专利
+              </span>
+            </div>
+            <h3>一种煤矿综合能源系统大规模约束调度方法及系统</h3>
+            <p class="patent-authors">左明成，赵光辉，张勇，张鑫</p>
+            <p class="patent-no">ZL 2026 1 0584526.1</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Contact ==================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel" data-reveal>
+          <div class="contact-copy">
+            <p class="section-kicker">07 — Contact</p>
+            <h2 id="contact-title">欢迎交流与合作</h2>
+            <p>欢迎就智能优化、时间序列预测与矿山综合能源系统等方向开展科研合作与学术交流。</p>
+            <div class="contact-actions">
+              <a class="btn btn-light" href="mailto:mingcheng.zuo@cumt.edu.cn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="m3 7 9 6 9-6"/>
+                </svg>
+                发送邮件
+              </a>
+              <button class="btn btn-outline-light" type="button" data-copy-email="mingcheng.zuo@cumt.edu.cn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="12" height="12" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                复制邮箱
+              </button>
+              <a class="btn btn-outline-light" href="https://github.com/MingchengZuo" target="_blank" rel="noopener me">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <dl class="contact-info">
+            <div>
+              <dt>邮箱</dt>
+              <dd><a href="mailto:mingcheng.zuo@cumt.edu.cn">mingcheng.zuo@cumt.edu.cn</a></dd>
+            </div>
+            <div>
+              <dt>电话</dt>
+              <dd><a href="tel:+8613349987465">133-4998-7465</a></dd>
+            </div>
+            <div>
+              <dt>单位</dt>
+              <dd>中国矿业大学 计算机科学与技术学院 / 人工智能学院</dd>
+            </div>
+            <div>
+              <dt>地址</dt>
+              <dd>江苏省徐州市</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        左明成
+        <small>Mingcheng Zuo · Academic Homepage</small>
+      </div>
+      <div class="footer-note">
+        <p>最后更新：2026 年 12 月 · 基于 GitHub Pages 构建</p>
+        <p><a href="https://github.com/MingchengZuo/MingchengZuo.github.io" target="_blank" rel="noopener">查看站点源码</a> · <a href="#top">返回顶部 ↑</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
