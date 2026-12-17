@@ -3,7 +3,7 @@
 **副教授、博士生导师**  
 中国矿业大学 计算机科学与技术学院 / 人工智能学院
 
-[个人主页](https://ZMC-dot.github.io/) · [简历 PDF](assets/pdf/zuo-mingcheng-resume.pdf) · [GitHub](https://github.com/MingchengZuo) · [邮箱](mailto:mingcheng.zuo@cumt.edu.cn)
+[个人主页](https://MingchengZuo.github.io/) · [简历 PDF](assets/pdf/zuo-mingcheng-resume.pdf) · [GitHub](https://github.com/MingchengZuo) · [邮箱](mailto:mingcheng.zuo@cumt.edu.cn)
 
 江苏省青托 · 江苏省产业专家
 
